@@ -464,7 +464,7 @@ import pandas as pd
 import plotly.express as px
 
 st.set_page_config(layout="wide")  # Full-width layout
-st.title("Placement Data Analytics Dashboard by Siddartha")
+st.title("Placement Data Analytics Dashboard ")
 
 # Read CSV
 df = pd.read_csv("data.csv")
